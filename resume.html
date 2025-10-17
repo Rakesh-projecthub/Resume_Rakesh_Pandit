@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rakesh Pandit | Resume</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f3f5f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1000px;
+      background: #fff;
+      margin: 50px auto;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      padding: 40px 50px;
+    }
+
+    header {
+      text-align: center;
+      border-bottom: 3px solid #0078ff;
+      padding-bottom: 20px;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #0078ff;
+    }
+
+    header h3 {
+      color: #555;
+      font-weight: 500;
+      margin-top: 5px;
+    }
+
+    .section-title {
+      color: #0078ff;
+      border-left: 4px solid #0078ff;
+      padding-left: 10px;
+      font-size: 1.3rem;
+      margin: 25px 0 10px;
+      font-weight: 600;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    .info, .skills, .education, .projects, .contact {
+      margin-bottom: 25px;
+    }
+
+    .info p, .education p, .projects p {
+      margin: 5px 0;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #0078ff;
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 25px;
+      margin: 5px 6px;
+      font-size: 0.9rem;
+    }
+
+    .projects li {
+      margin-bottom: 15px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    button {
+      background: #0078ff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #005ecc;
+    }
+
+    .contact a {
+      text-decoration: none;
+      color: #0078ff;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .container {
+        padding: 25px;
+      }
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+
+    /* Animation */
+    [data-animate] {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease-out;
+    }
+
+    [data-animate].visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>Rakesh Pandit</h1>
+      <h3>Second Year Computer Engineering Student</h3>
+      <p><i class="fas fa-map-marker-alt"></i> India | <i class="fas fa-envelope"></i> rakesh.pandit24@sakec.ac.in | <i class="fas fa-phone"></i> +91 9136868428</p>
+    </header>
+
+    <section class="info" data-animate>
+      <h2 class="section-title">Profile</h2>
+      <p>Motivated and curious Computer Engineering student with a strong foundation in programming, problem-solving, and system design. Passionate about software development, AI, and emerging technologies. Always eager to learn and take on challenging projects that enhance both technical and teamwork skills.</p>
+    </section>
+
+    <section class="education" data-animate>
+      <h2 class="section-title">Education</h2>
+      <p><strong>Bachelor of Engineering in Computer Engineering</strong></p>
+      <p>Shah and Anchor Kutchhi Engineering College, Chembur</p>
+      <p>Second Year (2024–2028)</p>
+      <p>CGPA: 9.5 / 10 (Current)</p>
+    </section>
+
+    <section class="skills" data-animate>
+      <h2 class="section-title">Technical Skills</h2>
+      <span>C</span>
+      <span>C++</span>
+      <span>Python</span>
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>SQL</span>
+      <span>Data Structures</span>
+      <span>OOP</span>
+      <span>Git & GitHub</span>
+    </section>
+
+    <section class="projects" data-animate>
+      <h2 class="section-title">Projects</h2>
+      <ul>
+        <li>
+          <strong>Plant Watering Simulation (C Graphics Project)</strong><br>
+          Designed an interactive simulation of an automated plant watering system using C graphics. Demonstrated use of structures, timing functions, and graphics animation.
+        </li>
+        <li>
+          <strong>Recipe Finder (Web Project)</strong><br>
+          Developed a responsive web app using HTML, CSS, and JavaScript that fetches and displays recipes from an API based on ingredients.
+        </li>
+        <li>
+          <strong>Cache Memory Use in Laptops</strong><br>
+          Presented a study on cache memory architecture and its optimization in modern processors for performance improvement.
+        </li>
+      </ul>
+    </section>
+
+    <section class="contact" data-animate>
+      <h2 class="section-title">Contact</h2>
+      <p><i class="fas fa-envelope"></i> <a href="mailto:rakesh.pandit24@sakec.ac.in">rakesh.pandit24@sakec.ac.in</a></p>
+      <p><i class="fab fa-linkedin"></i> <a href="https://linkedin.com/in/rakeshpandit" target="_blank">linkedin.com/in/rakeshpandit</a></p>
+      <p><i class="fab fa-github"></i> <a href="https://github.com/rakeshpandit" target="_blank">github.com/rakeshpandit</a></p>
+    </section>
+
+    <footer>
+      <button onclick="window.print()"><i class="fas fa-download"></i> Download PDF</button>
+    </footer>
+  </div>
+
+  <script>
+    const elements = document.querySelectorAll('[data-animate]');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    });
+
+    elements.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
